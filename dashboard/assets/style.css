@@ -1,0 +1,1243 @@
+/* =========================================================
+   MAVEN FUZZY FACTORY DASHBOARD
+   THEME 3 - SOFT BLUE
+   Clean • Calm • Professional • Modern
+   ========================================================= */
+
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+
+    background: #eef6ff;
+    color: #172b4d;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+}
+
+
+/* =========================================================
+   APPLICATION
+   ========================================================= */
+
+.app-container {
+    width: 100%;
+    min-height: 100vh;
+    background: #eef6ff;
+}
+
+
+/* =========================================================
+   TOP HEADER
+   ========================================================= */
+
+.top-header {
+    width: 100%;
+    min-height: 108px;
+
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f5faff 55%,
+        #e7f2ff 100%
+    );
+
+    color: #172b4d;
+
+    border-bottom: 1px solid #d7e7f7;
+
+    box-shadow:
+        0 4px 18px rgba(51, 102, 153, 0.08);
+}
+
+
+/* =========================================================
+   HEADER BRAND
+   ========================================================= */
+
+.header-brand {
+    min-width: 290px;
+    flex-shrink: 0;
+}
+
+.header-title {
+    margin: 0;
+
+    color: #183b66;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.header-subtitle {
+    margin: 7px 0 0;
+
+    color: #6d89a8;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   HEADER NAVIGATION
+   ========================================================= */
+
+.header-navigation {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.header-section-title {
+    margin: 0;
+
+    color: #6b86a5;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DASHBOARD DROPDOWN
+   ========================================================= */
+
+.dashboard-dropdown {
+    width: 290px;
+    max-width: 100%;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+}
+
+.dashboard-dropdown .Select-control {
+    min-height: 44px !important;
+
+    background: #ffffff !important;
+
+    border: 1px solid #c9dced !important;
+    border-radius: 10px !important;
+
+    box-shadow:
+        0 2px 8px rgba(55, 105, 155, 0.06) !important;
+}
+
+.dashboard-dropdown .Select-value-label {
+    color: #254b73 !important;
+    font-weight: 600;
+}
+
+.dashboard-dropdown .Select-placeholder {
+    color: #8aa1bb !important;
+}
+
+.dashboard-dropdown .Select-arrow {
+    border-top-color: #4c9fe8 !important;
+}
+
+.dashboard-dropdown .Select-menu-outer {
+    z-index: 9999;
+
+    background: #ffffff;
+
+    border: 1px solid #c9dced;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 12px 30px rgba(42, 86, 125, 0.14);
+
+    overflow: hidden;
+}
+
+.dashboard-dropdown .Select-option {
+    padding: 12px 14px;
+
+    color: #456783;
+    background: #ffffff;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+}
+
+.dashboard-dropdown .Select-option:hover {
+    color: #174b78;
+    background: #edf6ff;
+}
+
+.dashboard-dropdown .Select-option.is-selected {
+    color: #ffffff;
+    background: #5aa9e6;
+}
+
+
+/* =========================================================
+   HEADER TECHNOLOGY
+   ========================================================= */
+
+.header-tech {
+    min-width: 220px;
+    flex-shrink: 0;
+
+    text-align: right;
+}
+
+.header-footer-title {
+    margin: 0 0 5px;
+
+    color: #365b7e;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.header-footer-text {
+    margin: 0;
+
+    color: #8aa1bb;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.content {
+    width: 100%;
+    min-height: calc(100vh - 108px);
+
+    padding: 40px 48px 60px;
+
+    background:
+        radial-gradient(
+            circle at 85% 5%,
+            rgba(90, 169, 230, 0.10),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 8% 90%,
+            rgba(166, 213, 247, 0.16),
+            transparent 30%
+        ),
+        #eef6ff;
+}
+
+.content > * {
+    width: 100%;
+    max-width: 1650px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-title {
+    margin: 0;
+
+    color: #193b60;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.page-description {
+    margin: 10px 0 0;
+
+    color: #718aa5;
+
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   KPI CONTAINER
+   ========================================================= */
+
+.kpi-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 22px;
+
+    width: 100%;
+
+    margin-bottom: 36px;
+}
+
+
+/* =========================================================
+   KPI CARD
+   ========================================================= */
+
+.kpi-card {
+    position: relative;
+
+    display: block;
+
+    min-width: 0;
+    min-height: 170px;
+
+    padding: 28px 24px 24px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #d5e5f4;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 20px rgba(53, 103, 148, 0.08);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.kpi-card::before {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    content: "";
+
+    background: #5aa9e6;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #a9d3f2;
+
+    box-shadow:
+        0 12px 28px rgba(53, 103, 148, 0.13);
+}
+
+
+/* =========================================================
+   KPI CONTENT
+   ========================================================= */
+
+.kpi-content {
+    width: 100%;
+    min-width: 0;
+
+    padding-right: 82px;
+}
+
+.kpi-title {
+    margin: 8px 0 15px;
+
+    color: #7b91aa;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    line-height: 1.45;
+    letter-spacing: 0.65px;
+
+    text-transform: uppercase;
+
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.kpi-value {
+    margin: 0;
+
+    color: #1b426a;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(24px, 1.7vw, 34px);
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   KPI ICON
+   ========================================================= */
+
+.kpi-icon {
+    position: absolute;
+
+    top: 25px;
+    right: 22px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 56px;
+    height: 56px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 0 0 1px rgba(90, 169, 230, 0.08);
+}
+
+.kpi-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+
+/* =========================================================
+   KPI ICON COLORS
+   ========================================================= */
+
+.revenue-icon {
+    color: #4b9ddd;
+    background: #e8f4ff;
+}
+
+.orders-icon {
+    color: #5aa9e6;
+    background: #edf7ff;
+}
+
+.aov-icon {
+    color: #378ccc;
+    background: #e5f2fc;
+}
+
+.profit-icon {
+    color: #68aee0;
+    background: #eef8ff;
+}
+
+.margin-icon {
+    color: #468fc7;
+    background: #e7f3fc;
+}
+
+
+/* =========================================================
+   KPI TOP COLORS
+   ========================================================= */
+
+.kpi-card:nth-child(1)::before {
+    background: #4b9ddd;
+}
+
+.kpi-card:nth-child(2)::before {
+    background: #5aa9e6;
+}
+
+.kpi-card:nth-child(3)::before {
+    background: #68aee0;
+}
+
+.kpi-card:nth-child(4)::before {
+    background: #7db9e5;
+}
+
+.kpi-card:nth-child(5)::before {
+    background: #378ccc;
+}
+
+
+/* =========================================================
+   CHART CARD
+   ========================================================= */
+
+.chart-card {
+    width: 100%;
+    min-width: 0;
+
+    margin-bottom: 26px;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid #d5e5f4;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 20px rgba(53, 103, 148, 0.07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CHART ROW
+   ========================================================= */
+
+.chart-row {
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+
+    margin-bottom: 28px;
+}
+
+.chart-row > * {
+    min-width: 0;
+}
+
+
+/* =========================================================
+   HALF WIDTH CHART
+   ========================================================= */
+
+.chart-half {
+    flex: 1 1 0;
+
+    width: 50%;
+    min-width: 0;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid #d5e5f4;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 20px rgba(53, 103, 148, 0.07);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SECTION TITLES
+   ========================================================= */
+
+.section-title {
+    margin: 0 0 7px;
+
+    color: #244b70;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+
+    line-height: 1.25;
+}
+
+.section-description {
+    margin: 0 0 18px;
+
+    color: #7890a9;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   MARKETING PAGE
+   ========================================================= */
+
+.marketing-page {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    column-gap: 26px;
+    row-gap: 0;
+
+    align-items: start;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.marketing-page > .page-header {
+    grid-column: 1 / -1;
+}
+
+.marketing-page > .kpi-container {
+    grid-column: 1 / -1;
+}
+
+.marketing-page > .section-title:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.marketing-page > .section-description:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 4;
+}
+
+.marketing-page > .chart-row:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 5;
+}
+
+.marketing-page > .section-title:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.marketing-page > .section-description:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.marketing-page > .chart-row:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 5;
+}
+
+.marketing-page > .section-title:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 6;
+
+    margin-top: 18px;
+}
+
+.marketing-page > .section-description:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 7;
+}
+
+.marketing-page > .chart-row:nth-of-type(2) {
+    grid-column: 1 / -1;
+    grid-row: 8;
+}
+
+
+/* =========================================================
+   PLOTLY CHART FIXES
+   ========================================================= */
+
+.js-plotly-plot {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.plot-container {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    border-radius: 10px;
+}
+
+.js-plotly-plot .plotly {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.js-plotly-plot .main-svg {
+    max-width: 100%;
+}
+
+.js-plotly-plot .modebar {
+    right: 8px !important;
+}
+
+
+/* =========================================================
+   PLACEHOLDER CARD
+   ========================================================= */
+
+.placeholder-card {
+    width: 100%;
+
+    padding: 42px;
+
+    background: #ffffff;
+
+    border: 1px solid #d5e5f4;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 20px rgba(53, 103, 148, 0.08);
+}
+
+.placeholder-card h3 {
+    margin: 0 0 12px;
+
+    color: #244b70;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+}
+
+.placeholder-card p {
+    margin: 0;
+
+    color: #7890a9;
+
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.dashboard-button {
+    padding: 11px 20px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #5aa9e6 0%,
+        #378ccc 100%
+    );
+
+    border: 1px solid rgba(55, 140, 204, 0.25);
+
+    border-radius: 8px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.dashboard-button:hover {
+    background: linear-gradient(
+        135deg,
+        #68b2ea 0%,
+        #4b9ddd 100%
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 18px rgba(55, 140, 204, 0.18);
+}
+
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+.dashboard-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: #ffffff;
+
+    border: 1px solid #d5e5f4;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+.dashboard-table th {
+    padding: 14px 16px;
+
+    color: #527696;
+
+    background: #edf6ff;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    text-align: left;
+
+    text-transform: uppercase;
+}
+
+.dashboard-table td {
+    padding: 14px 16px;
+
+    color: #486783;
+
+    border-top: 1px solid #e6f0f8;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+}
+
+.dashboard-table tr:hover {
+    background: #f3f9ff;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   ========================================================= */
+
+@media (max-width: 1500px) {
+
+    .top-header {
+        gap: 28px;
+
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .header-brand {
+        min-width: 250px;
+    }
+
+    .header-tech {
+        min-width: 190px;
+    }
+
+    .content {
+        padding-left: 34px;
+        padding-right: 34px;
+    }
+
+    .kpi-container {
+        gap: 18px;
+    }
+
+    .kpi-card {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .kpi-content {
+        padding-right: 74px;
+    }
+
+    .kpi-icon {
+        right: 20px;
+
+        width: 58px;
+        height: 58px;
+    }
+
+    .kpi-icon svg {
+        width: 29px;
+        height: 29px;
+    }
+
+    .kpi-value {
+        font-size: 28px;
+    }
+}
+
+
+/* =========================================================
+   TABLET / SMALL LAPTOP
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .top-header {
+        gap: 22px;
+        padding: 22px 26px;
+    }
+
+    .header-brand {
+        min-width: 230px;
+    }
+
+    .header-tech {
+        display: none;
+    }
+
+    .dashboard-dropdown {
+        width: 260px;
+    }
+
+    .content {
+        padding: 34px 28px 50px;
+    }
+
+    .page-title {
+        font-size: 34px;
+    }
+
+    .kpi-container {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .kpi-card {
+        min-height: 165px;
+    }
+
+    .kpi-content {
+        padding-right: 78px;
+    }
+
+    .kpi-value {
+        font-size: 29px;
+    }
+
+    .marketing-page {
+        display: block;
+    }
+
+    .marketing-page .section-title,
+    .marketing-page .section-description,
+    .marketing-page .chart-row {
+        width: 100%;
+    }
+
+    .marketing-page .section-title {
+        margin-top: 28px;
+    }
+
+    .marketing-page .chart-row {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 22px;
+    }
+
+    .marketing-page .chart-half {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .top-header {
+        min-height: auto;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 20px;
+
+        padding: 24px 22px;
+    }
+
+    .header-brand {
+        min-width: 0;
+    }
+
+    .header-title {
+        font-size: 24px;
+    }
+
+    .header-navigation {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 10px;
+    }
+
+    .dashboard-dropdown {
+        width: 100%;
+    }
+
+    .content {
+        min-height: calc(100vh - 220px);
+
+        padding: 30px 20px 40px;
+    }
+
+    .page-title {
+        font-size: 31px;
+    }
+
+    .page-description {
+        font-size: 14px;
+    }
+
+    .kpi-container {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 18px;
+    }
+
+    .kpi-card {
+        min-height: 160px;
+
+        padding: 26px 20px 22px;
+    }
+
+    .kpi-content {
+        padding-right: 76px;
+    }
+
+    .kpi-title {
+        font-size: 11px;
+    }
+
+    .kpi-value {
+        font-size: 27px;
+    }
+
+    .kpi-icon {
+        top: 36px;
+        right: 18px;
+
+        width: 56px;
+        height: 56px;
+    }
+
+    .kpi-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .chart-row {
+        flex-direction: column;
+
+        gap: 22px;
+    }
+
+    .chart-half {
+        width: 100%;
+
+        padding: 20px;
+    }
+
+    .chart-card {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 520px) {
+
+    .top-header {
+        padding: 20px 16px;
+    }
+
+    .header-title {
+        font-size: 22px;
+    }
+
+    .header-subtitle {
+        font-size: 12px;
+    }
+
+    .content {
+        padding: 24px 14px 35px;
+    }
+
+    .page-header {
+        margin-bottom: 24px;
+    }
+
+    .page-title {
+        font-size: 28px;
+    }
+
+    .page-description {
+        font-size: 13px;
+    }
+
+    .kpi-container {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+
+    .kpi-card {
+        min-height: 150px;
+
+        padding: 26px 22px 22px;
+    }
+
+    .kpi-content {
+        padding-right: 88px;
+    }
+
+    .kpi-title {
+        margin-bottom: 13px;
+
+        font-size: 12px;
+    }
+
+    .kpi-value {
+        font-size: 30px;
+    }
+
+    .kpi-icon {
+        top: 38px;
+        right: 22px;
+
+        width: 62px;
+        height: 62px;
+    }
+
+    .kpi-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .section-title {
+        font-size: 21px;
+    }
+
+    .section-description {
+        font-size: 12px;
+    }
+
+    .chart-card,
+    .chart-half {
+        padding: 14px;
+
+        border-radius: 14px;
+    }
+
+    .placeholder-card {
+        padding: 26px 22px;
+    }
+
+    .placeholder-card h3 {
+        font-size: 22px;
+    }
+
+    .dashboard-table {
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+    .content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .kpi-card {
+        padding: 22px 16px;
+    }
+
+    .kpi-content {
+        padding-right: 78px;
+    }
+
+    .kpi-value {
+        font-size: 26px;
+    }
+
+    .kpi-icon {
+        right: 15px;
+
+        width: 54px;
+        height: 54px;
+    }
+
+    .kpi-icon svg {
+        width: 26px;
+        height: 26px;
+    }
+}
