@@ -2,7 +2,7 @@ from sqlalchemy import create_engine
 import pandas as pd
 
 DB_USER = "root"
-DB_PASSWORD = "kaushikmysql"
+DB_PASSWORD = "kaushik"
 DB_HOST = "localhost"
 DB_PORT = "3306"
 DB_NAME = "ecommerce"
